@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/ListPDF.spec
+!/editor.py
+!/test_save_as.py
+!/requirements.txt
